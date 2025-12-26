@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>JB Mini Mart and More</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="header-container">
+        <img src="logo.jpg" alt="JB Mini Mart Logo" class="logo">
+
+        <div class="hamburger" onclick="toggleMenu()">
+            ☰
+        </div>
+
+        <nav id="nav-menu">
+            <a href="#home">Accueil</a>
+            <a href="#services">Régularisation</a>
+            <a href="#moving">Déménagement</a>
+            <select id="languageSwitcher">
+                <option value="fr">FR</option>
+                <option value="en">EN</option>
+            </select>
+        </nav>
+    </div>
+</header>
+
+
+<!-- ACCUEIL -->
+<section id="home">
+    <h1>JB Mini Mart and More</h1>
+    <p>Packages alimentaires disponibles</p>
+
+    <div class="packages">
+        <!-- Package -->
+        <div class="package" onclick="openModal(
+'Package Familial',
+'Riz, Spaghetti, Pois secs, Huile d’olive',
+'$35',
+'images/package1.jpg'
+)">
+    <img src="familial.jpg" alt="Package Familial">
+    <h3>Package Familial</h3>
+    <p>$35</p>
+</div>
+
+            <div class="package" onclick="openModal(
+'Package Familial',
+'Riz, Spaghetti, Pois secs, Huile d’olive',
+'$35',
+'images/package1.jpg'
+)">
+    <img src="Familial1.jpg" alt="Package Familial">
+    <h3>Package Familial</h3>
+    <p>$25</p>
+</div>
+
+            <div class="package" onclick="openModal(
+'Package Standard',
+'Riz, Spaghetti, Pois secs, Huile d’olive',
+'$35',
+'images/package1.jpg'
+)">
+    <img src="Standard.jpg" alt="Package Familial">
+    <h3>Package Standard</h3>
+    <p>$18</p>
+</div>
+
+            <div class="package" onclick="openModal(
+'Package Économique',
+'Riz, Spaghetti, Pois secs, Huile d’olive',
+'$35',
+'images/package1.jpg'
+)">
+    <img src="Économique.jpg" alt="Package Familial">
+    <h3>Package Économique</h3>
+    <p>$45</p>
+</div>
+
+            <div class="package" onclick="openModal(
+'Package Étudiant',
+'Riz, Spaghetti, Pois secs, Huile d’olive',
+'$35',
+'images/package1.jpg'
+)">
+    <img src="Étudiant.jpg" alt="Package Familial">
+    <h3>Package Étudiant</h3>
+    <p>$15</p>
+</div>
+
+            <div class="package" onclick="openModal(
+'Package VIP',
+'Riz, Spaghetti, Pois secs, Huile d’olive',
+'$35',
+'images/package1.jpg'
+)">
+    <img src="vip.jpg" alt="Package Familial">
+    <h3>Package VIP</h3>
+    <p>$60</p>
+</div>
+
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+    <h2>Service de régularisation</h2>
+    <ul>
+        <li>Traduction de documents</li>
+        <li>Immigration</li>
+        <li>Notaire</li>
+        <li>Asile, TPS</li>
+        <li>Carte de travail</li>
+        <li>Ajustement de statut</li>
+        <li>Naturalisation</li>
+        <li>Photos passeport</li>
+    </ul>
+
+    <a class="btn" href="https://wa.me/13175524239" target="_blank">
+        📲 Prendre rendez-vous
+    </a>
+</section>
+
+<!-- DÉMÉNAGEMENT -->
+<section id="moving">
+    <h2>Service de déménagement</h2>
+    <p>Nous offrons le service de déménagement partout aux États-Unis.</p>
+
+    <a class="btn" href="https://wa.me/13175524239" target="_blank">
+        📦 Prendre rendez-vous
+    </a>
+</section>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span onclick="closeModal()" class="close">&times;</span>
+        <img id="modalImage" class="modal-img">
+        <h3 id="modalTitle"></h3>
+        <p id="modalContent"></p>
+        <p id="modalPrice"></p>
+
+        <a class="btn" href="https://wa.me/13175524239" target="_blank">
+            Commander via WhatsApp
+        </a>
+    </div>
+</div>
+
+
+<footer>
+    <p>📍 5320 Madison Avenue, Indianapolis, IN 46227</p>
+    <p>📧 jbmultipleservicesllc@gmail.com</p>
+    <p>📞 WhatsApp: +1 317 552 4239</p>
+
+    <iframe
+        src="https://www.google.com/maps?q=5320%20Madison%20Ave%20Indianapolis%20IN%2046227&output=embed"
+        loading="lazy">
+    </iframe>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

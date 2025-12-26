@@ -1,0 +1,154 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff;
+    color: #333;
+}
+
+header {
+    background: #c40000;
+    color: white;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    height: 50px;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.packages {
+    display: grid;
+    grid-template-columns: repeat(3 , minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.package {
+    border: 2px solid #c40000;
+    padding: 20px;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.package:hover {
+    background: #ffe5e5;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    background: #c40000;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+footer {
+    background: #f2f2f2;
+    padding: 20px;
+}
+
+iframe {
+    width: 100%;
+    height: 250px;
+    border: 0;
+    margin-top: 10px;
+}
+
+/* MODAL */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+}
+
+.modal-content {
+    background: white;
+    margin: 10% auto;
+    padding: 20px;
+    max-width: 400px;
+    border-radius: 8px;
+}
+
+.close {
+    float: right;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.package img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.modal-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Hamburger caché par défaut */
+.hamburger {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: white;
+}
+
+/* MENU MOBILE */
+@media (max-width: 768px) {
+
+    nav {
+        display: none;
+        flex-direction: column;
+        background: #c40000;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        padding: 15px 0;
+        z-index: 1000;
+    }
+
+    nav a, nav select {
+        margin: 10px 0;
+        text-align: center;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    nav.show {
+        display: flex;
+    }
+
+    .packages {
+        grid-template-columns: 1fr;
+    }
+}
